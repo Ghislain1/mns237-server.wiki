@@ -8,3 +8,4 @@
 1. [Angular structure big project](https://itnext.io/choosing-a-highly-scalable-folder-structure-in-angular-d987de65ec7)
 1. [Angular structure big project source code from 3](https://github.com/Ismaestro/angular9-example-app)
 1. [Real Word but with ASP-NETCore](https://aspnetcorespa.fullstackpro.xyz/) - showas loading using angular [code](https://github.com/asadsahi/AspNetCoreSpa)
+1. [Loading page](https://github.com/asadsahi/AspNetCoreSpa/blob/master/src/Presentation/Web/ClientApp/src/app/shared/components/loading/loading.component.scss) shows how to implement loading page in angular
