@@ -5,3 +5,5 @@
 # Samples
 1. [hateoas-examples](https://github.com/spring-projects/spring-hateoas-examples) - Repository of code samples used to build a flexible, backward compatible RESTful API.
 1. [CI in circleCI & Angular](https://www.ng-conf.org/2020/build-deploy-angular-cloud/) - Shows how to setup angular app in circleci to build and test
+1. [Angular structure big project](https://itnext.io/choosing-a-highly-scalable-folder-structure-in-angular-d987de65ec7)
+1. [Angular structure big project source code from 3](https://github.com/Ismaestro/angular9-example-app)
