@@ -7,3 +7,4 @@
 1. [CI in circleCI & Angular](https://www.ng-conf.org/2020/build-deploy-angular-cloud/) - Shows how to setup angular app in circleci to build and test
 1. [Angular structure big project](https://itnext.io/choosing-a-highly-scalable-folder-structure-in-angular-d987de65ec7)
 1. [Angular structure big project source code from 3](https://github.com/Ismaestro/angular9-example-app)
+1. [Real Word but with ASP-NETCore](https://aspnetcorespa.fullstackpro.xyz/) - showas loading using angular [code](https://github.com/asadsahi/AspNetCoreSpa)
