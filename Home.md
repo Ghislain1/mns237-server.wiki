@@ -14,8 +14,5 @@
 # Git 
 |Purpose | Command | Comments
 --------|-----------| -------|
-To keep master and branch synchronized| git checkout master
-git pull
-git checkout mobiledevicesupport
-git merge master | To avoid conflict during merge
+To keep master and branch synchronized| git checkout master git pull git checkout mobiledevicesupport git merge master | To avoid conflict during merge
 A|B|C
