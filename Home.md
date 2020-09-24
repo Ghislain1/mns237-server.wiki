@@ -10,3 +10,12 @@
 1. [Real Word but with ASP-NETCore](https://aspnetcorespa.fullstackpro.xyz/) - showas loading using angular [code](https://github.com/asadsahi/AspNetCoreSpa)
 1. [Loading page](https://github.com/asadsahi/AspNetCoreSpa/blob/master/src/Presentation/Web/ClientApp/src/app/shared/components/loading/loading.component.scss) shows how to implement loading page in angular
 1. **[Angular 10 in Action](https://github.com/ganatan/angular10-app)** - show feature of angular in Action - [Life Demo](https://angular.ganatan.com/)
+
+# Git 
+|Purpose | Command | Comments
+--------|-----------| -------|
+To keep master and branch synchronized| git checkout master
+git pull
+git checkout mobiledevicesupport
+git merge master | To avoid conflict during merge
+A|B|C
