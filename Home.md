@@ -16,5 +16,5 @@
 |Purpose | Command | Comments
 --------|-----------| -------|
 To keep master and branch synchronized|   ```git checkout master -> git pull ->git checkout <Your branch> -> git merge master``` | To avoid conflict during merge
-A|B|C
-How to deploy | [Deploy](https://angular.io/guide/deployment#deploy-to-github-pages) | A
+Deploy to GitHub pages | [Deploy](https://angular.io/guide/deployment#deploy-to-github-pages) | A
+A|aa|c
