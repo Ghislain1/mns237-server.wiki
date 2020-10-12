@@ -12,6 +12,8 @@
 1. **[Angular 10 in Action](https://github.com/ganatan/angular10-app)** - show feature of angular in Action - [Life Demo](https://angular.ganatan.com/)
 1. [WebUI Blog](https://blog.angular.io/) --Display **Blog/ Activity** ui sample
 1. [Combine Bootstrap and Angular](https://github.com/wrappixel/monster-angular-lite) - Best practice
+1. AnguLAR [REAL world projects](https://github.com/coryrylan/ng-projects) -- list some nice project using 
+1. Angular project use Login- [Demo](https://angularspree.firebaseapp.com/auth/login) -- [Source](https://github.com/aviabird/angularspree)
 
 # Git 
 |Purpose | Command | Comments
