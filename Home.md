@@ -14,6 +14,7 @@
 1. [Combine Bootstrap and Angular](https://github.com/wrappixel/monster-angular-lite) - Best practice
 1. AnguLAR [REAL world projects](https://github.com/coryrylan/ng-projects) -- list some nice project using 
 1. Angular project use Login- [Demo](https://angularspree.firebaseapp.com/auth/login) -- [Source](https://github.com/aviabird/angularspree)
+1. Protonmail [Source](https://github.com/ProtonMail/WebClient/blob/public/package.json) - Shows  how to complex package.json in Angular
 
 # Git 
 |Purpose | Command | Comments
