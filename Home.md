@@ -22,3 +22,4 @@
 To keep master and branch synchronized|   ```git checkout master -> git pull ->git checkout <Your branch> -> git merge master``` | To avoid conflict during merge
 Deploy to GitHub pages | [Deploy](https://angular.io/guide/deployment#deploy-to-github-pages) | copy and rename index.html to 404.index
 A|aa|c
+How do I clone a specific Git branch?| git clone --single-branch --branch <branchname> <url>|  url=same as your clone master
